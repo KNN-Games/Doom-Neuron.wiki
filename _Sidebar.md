@@ -6,7 +6,8 @@
 - [System zapisów](System-zapisów)
 
 ### Bronie
-- [Miecz]()
+- [Miecz](Summon-Sword-Przyzwij-Miecz)
+- [Kula](Summon-Orb-Przywij-Kulę)
 
 ## Fabuła i worldbuilding
 
