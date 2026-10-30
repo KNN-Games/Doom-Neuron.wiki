@@ -5,6 +5,9 @@
 ## Mechaniki
 - [System zapisów](System-zapisów)
 
+### Bronie
+- [Miecz]()
+
 ## Fabuła i worldbuilding
 
 
