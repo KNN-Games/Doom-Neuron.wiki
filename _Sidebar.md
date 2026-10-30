@@ -11,6 +11,9 @@
 
 ## Fabuła i worldbuilding
 
+### Postanie
+- [Gwardzista Zaru](Gwardzista-Zaru)
+- [Helion, świadoma Iluzja](Helion,-świadoma-iluzja)
 
 ## Mapy
 
