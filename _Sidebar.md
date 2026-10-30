@@ -10,7 +10,7 @@
 - [Kula](Kula)
 
 ## Fabuła i worldbuilding
-
+- [Technologia i motyw regresu](Technologia-i-motyw-regresu)
 ### Postanie
 - [Gwardzista Zaru](Gwardzista-Zaru)
 - [Helion, świadoma Iluzja](Helion,-świadoma-iluzja)
