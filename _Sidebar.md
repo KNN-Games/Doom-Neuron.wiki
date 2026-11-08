@@ -11,7 +11,7 @@
 
 ## Fabuła i worldbuilding
 - [Technologia i motyw regresu](Technologia-i-motyw-regresu)
-### Postanie
+### Postacie
 - [Gwardzista Zaru](Gwardzista-Zaru)
 - [Helion, świadoma Iluzja](Helion,-świadoma-iluzja)
 
