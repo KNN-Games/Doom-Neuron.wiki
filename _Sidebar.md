@@ -18,10 +18,10 @@
 - [Inspiracje Graficzne](Inspiracje-graficzne)
 
 ### Postacie
-- [Protagonistka](Protagonistka)
-- [Król](Król)
-- [Mąż](Mąż)
-- [Dealer](Dealer)
+- [Mary/Maria, protagonistka](Maria)
+- [The King/Król, antagonista](Król)
+- [Joseph/Józef](Józef)
+- [The Dealer](Dealer)
 
 ## Mapy
 - [Tutorial](Tutorial)
