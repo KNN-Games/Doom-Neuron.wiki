@@ -4,6 +4,8 @@
 
 ## Mechaniki
 - [System zapisów](System-zapisów)
+
+### UI
 - [Ekran mapy](Mapa)
 
 ### Bronie
