@@ -4,21 +4,29 @@
 
 ## Mechaniki
 - [System zapisów](System-zapisów)
+- [Ekran mapy](Mapa)
 
 ### Bronie
 - [Miecz](Miecz)
 - [Kula](Kula)
 
+### Akcesoria
+
 ## Fabuła i worldbuilding
-- [Technologia i motyw regresu](Technologia-i-motyw-regresu)
 - [Inspiracje Graficzne](Inspiracje-graficzne)
 
 ### Postacie
-- [Gwardzista Zaru](Gwardzista-Zaru)
-- [Helion, świadoma Iluzja](Helion,-świadoma-iluzja)
+- [Protagonistka](Protagonistka)
+- [Król](Król)
+- [Mąż](Mąż)
+- [Dealer](Dealer)
 
 ## Mapy
+- [Tutorial](Tutorial)
 
+## Muzyka i dźwięk
 
 ## Dokumentacja techniczna
-
+- [Wykorzystanie AI](Wykorzystanie-AI)
+- [Sekwencja start-to-level](Sekwencja-start-to-level)
+- [Opcjonalne pomysły na przyszłość](Luźne-pomysły)
