@@ -29,6 +29,5 @@
 ## Muzyka i dźwięk
 
 ## Dokumentacja techniczna
-- [Wykorzystanie AI](Wykorzystanie-AI)
 - [Sekwencja start-to-level](Sekwencja-start-to-level)
 - [Opcjonalne pomysły na przyszłość](Luźne-pomysły)
