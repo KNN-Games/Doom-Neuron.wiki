@@ -1,0 +1,3 @@
+- poziomy trudności
+- różne zakończenia zależne np. od tego jak szybko skończy się grę
+- opcjonalni, trudni bossowie
