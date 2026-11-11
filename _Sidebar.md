@@ -6,6 +6,9 @@
 - [System zapisów](System-zapisów)
 
 ### UI
+- [Menu główne](Menu-główne)
+- (Menu opcji)[Menu-opcji]
+- (HUD)[HUD]
 - [Ekran mapy](Mapa)
 
 ### Bronie
