@@ -7,8 +7,8 @@
 
 ### UI
 - [Menu główne](Menu-główne)
-- (Menu opcji)[Menu-opcji]
-- (HUD)[HUD]
+- [Menu opcji](Menu-opcji)
+- [HUD](HUD)
 - [Ekran mapy](Mapa)
 
 ### Bronie
