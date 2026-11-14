@@ -2,20 +2,13 @@ Polega na 6 slotach w których gracz może zapisywać swój postęp. Gracz nie m
 
 ## Bezpieczne pokoje
 
-Zapisy odbywają się tylko w specjalnych bezpiecznych strefach oraz przy zmianie poziomu (sceny), wyjście do menu nie zapisuje postępu.
+Zapisy odbywają się tylko w specjalnych bezpiecznych pokojach (safe rooms) oraz przy zmianie poziomu (sceny), wyjście do menu nie zapisuje postępu.
 
-*tłumaczenie z angielskiego!*
-
-> „Bezpieczne pokoje” to pomieszczenia rozmieszczone na całej mapie, wolne od przeciwników. Wewnątrz znajduje się biurko z arkuszem papieru oraz zielona skrzynka; podejście do biurka i interakcja z papierem przenoszą gracza do menu zapisu gry.
-> 
-
-> W menu zapisu gracz widzi numer pliku, łączny czas rozgrywki, swoją lokalizację (co pozwala uzyskać dostęp do mapy z odwiedzonymi i ukończonymi pomieszczeniami oraz wejściami do tych, które mogły zostać pominięte) oraz poziom trudności (którego nie można zmienić po utworzeniu zapisu). Na dole widnieje podpis gracza. Po lewej stronie znajduje się skrzynka zawierająca wszystkie posiadane akcesoria; interakcja z nią przenosi gracza do menu wyboru akcesoriów.
-> 
-
-> W menu akcesoriów gracz widzi swoją postać wraz z aktualnie założonymi przedmiotami, a w zielonej skrzynce – pozostałe dostępne akcesoria, które można szybko zmieniać. Wybrane akcesoria są widoczne na modelu postaci po lewej stronie ekranu. Kwestia menu zaklęć nie została jeszcze przeze mnie ustalona.
-> 
-
-*koniec tłumaczenia!*
+Bezpieczne pokoje są w każdym poziomie, można w nich:
+- zapisać postęp (checkpoint),
+- kupić coś u Dealera,
+- zmienić wybrane bronie,
+- zmienić wybrane akcesoria.
 
 ## Redukcja zdenerwowanie gracza
 
