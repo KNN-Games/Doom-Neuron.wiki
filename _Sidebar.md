@@ -11,11 +11,11 @@
 - [HUD](HUD)
 - [Ekran mapy](Mapa)
 
-### Bronie
+### [Bronie](Bronie)
 - [Miecz](Miecz)
 - [Kula](Kula)
 
-### Akcesoria
+### [Akcesoria](Akcesoria)
 
 ## Fabuła i worldbuilding
 - [Inspiracje Graficzne](Inspiracje-graficzne)
@@ -26,7 +26,7 @@
 - [Joseph/Józef](Józef)
 - [The Dealer](Dealer)
 
-## Mapy
+## [Poziomy](Poziomy)
 - [Tutorial](Tutorial)
 
 ## Muzyka i dźwięk
