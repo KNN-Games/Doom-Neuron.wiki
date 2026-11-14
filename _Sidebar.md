@@ -27,7 +27,7 @@
 - [The Dealer](Dealer)
 
 ### Przeciwnicy
-- [Stray/Zabłąkany](Stray/Zabłąkany)
+- [Stray/Zabłąkany](Stray)
 
 ## [Poziomy](Poziomy)
 - [Tutorial](Tutorial)
