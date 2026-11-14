@@ -26,6 +26,9 @@
 - [Joseph/Józef](Józef)
 - [The Dealer](Dealer)
 
+### Przeciwnicy
+- [Stray/Zabłąkany](Stray/Zabłąkany)
+
 ## [Poziomy](Poziomy)
 - [Tutorial](Tutorial)
 
