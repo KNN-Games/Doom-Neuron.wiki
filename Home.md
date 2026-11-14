@@ -53,19 +53,11 @@ Sklep:
 •	Bez dialogów / bardzo krótki dialog
 •	1-click otwiera sklep
 
-Mapa (fizyczna dla gracza):
-•	 Inspiracja mapą huncwotów z HP
-•	Na mapie widać, gdzie ma się iść/ gdzie była
-•	Jest dynamiczna (zmienia się treść)
-
 Tutorial poza zamkiem
 Mapa otwarta poza tutorial area (może na koniec)
 Przeciwnicy odradzają się w poprzednich lokacjach, ale jest twist (mniejszy loot, ulepszeni przeciwnicy [po bossie?])
 
 Ogólny gameplay dynamiczny, bez dialogów - ciągła akcja
-
-
-Jakiś system fast travel (jeśli będzie potrzeba)
 
 Znajdźki > jakiś marker czy wszystko jest znalezione/zrobione w lokacji
 Sekretne pokoje
