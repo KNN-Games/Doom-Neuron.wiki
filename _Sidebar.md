@@ -32,5 +32,4 @@
 ## Muzyka i dźwięk
 
 ## Dokumentacja techniczna
-- [Sekwencja start-to-level](Sekwencja-start-to-level)
 - [Opcjonalne pomysły na przyszłość](Luźne-pomysły)
