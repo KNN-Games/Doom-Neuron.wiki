@@ -7,7 +7,7 @@ A mindless creature existing between life and death. An undead that acts only on
 Slowly walks towards the player and swipes at them with both of their arms when close enugh. 
 
 ### Appearance: 
-Looks like a skinny human with tattered, bloody clothes, bloodshot eyes and pale skin. Grunts and growls when attacikng.
+Looks like a skinny human with tattered, bloody clothes, bloodshot eyes and pale skin. Grunts and growls when attacking.
 
 ### Stats: 
 Average HP, low damage and speed. Should be weak alone, but pose a threat when in numbers.
