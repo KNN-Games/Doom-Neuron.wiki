@@ -1,0 +1,1 @@
+_jak zrobicie design tego to wpiszcie tu co w nim jest, najlepiej z podpisanym obrazkiem/screenshotem_
