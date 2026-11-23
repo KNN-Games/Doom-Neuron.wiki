@@ -1,7 +1,5 @@
 Enemies will be used between levels throughout the game, therefore no enemy should directly power creep previous enemy. Enemy stats should reflect their role, but also not be overblown compared to other enemies of same kind. All enemies should pose some level of threat as they will be used throughout the game similarly to doom. Late game enemies shouldn’t necessarily have overinflated stats, but rather punish bad synergies or require more designated answers. Enemies shouldn’t directly lock out synergies found by players but should make them harder to execute. If enemy cannot be hit by regular projectiles, it needs a way to be dealt with otherwise by said projectiles.  
 
-Enemies may have simple variants trying to make them fit into their environment. 
-
 ### Enemy Template 
 
 - **Name**: (Keep it simple you may change it later) 
