@@ -12,7 +12,6 @@ System magiczny (bronie/zaklęcia):
 
 Inspiracje:
 •	dark souls 1 (vibe lokacji)
-•	DMC 1 (vibe lokacji)
 •	Noita (zaklęcia)
 
 Postacie główne:
@@ -20,9 +19,6 @@ Postacie główne:
 •	Antagonista (The King?)
 •	Mąż protagonistki (side boss?)
 
-Akcesoria:
-•	Przypisane do gracza
-•	Pozwalają na nowe akcje
 Movement:
 •	Na początku tylko bieganie
 
