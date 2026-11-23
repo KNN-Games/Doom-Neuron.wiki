@@ -17,7 +17,7 @@
 
 ### [Akcesoria](Akcesoria)
 
-## Fabuła i worldbuilding
+## [Fabuła i worldbuilding](lore)
 - [Inspiracje Graficzne](Inspiracje-graficzne)
 
 ### Postacie
