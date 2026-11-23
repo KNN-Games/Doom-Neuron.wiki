@@ -4,16 +4,6 @@ W wiki dodajemy całą dokumentację z gry, zarówno fabularną jak i techniczn�
 
 **CO JEST DO DODANIA:**
 
-System magiczny (bronie/zaklęcia): 
-•	zaklęcia używają krwi
-•	Czerwone/krwiste
-•	Duża różnorodność
-•	Mają podobny power level
-
-Inspiracje:
-•	dark souls 1 (vibe lokacji)
-•	Noita (zaklęcia)
-
 Postacie główne:
 •	Protagonistka
 •	Antagonista (The King?)
@@ -24,19 +14,6 @@ Movement:
 
 Bossy: 
 •	Fabuła ma ich ~3
-•	Są side bossy
-•	Pokonanie ulepsza zwykłych przeciwników
-
-Lore: 
-•	“Opcjonalne” gracz może po prostu strzelać i ominąć większość
-
-
-Wrogowie:
-•	Nawiązania do folkloru/mitologii (?)
-•	Zasięgowi i latający 
-•	Z zewnątrz iluzja człowieczeństwa
-•	Na początku zwykli potem potworni
-
 
 Muzyka / dźwięki:
 •	Dynamiczna w zależności od sytuacji
