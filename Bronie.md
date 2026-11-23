@@ -1,5 +1,7 @@
 Spells are players way of dealing with opponents (weapons). Player has access up to **3** spells at once mixing them however they want, every spell must be different from other spells, spells cannot power creep each other. Powerful spell that deals a lot of damage, needs to have a drawback that’s relative to it’s power. Spells that are reliable & are easy to get value from must be weaker than, spells that are less reliable or harder to fully utilize. All spells are based on blood manipulation using players health rather than mana. Player must balance spells that help regain health with should that deal damage. Every spell must interact with charge mechanic.  
 
+_Simply put: powerful weapons use blood as ammo, weak weapons have life steal_
+
 Charge mechanic allows players to put more blood into their spells, doing so will increase spells potency. This can change projectile/increase damage/allow for continuous fire. Most spells are balanced by the fact that player when hit, will lose focus and “misfire”, misfire causes ranged projectiles to explode in players hands, restoring % of blood spent into charge based on difficulty. Melee strikes will happen when hit regardless of whether player wants to strike currently, unless specified otherwise.  
 
 ### Template
