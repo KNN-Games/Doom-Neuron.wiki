@@ -2,7 +2,7 @@ Spells are players way of dealing with opponents (weapons). Player has access up
 
 Charge mechanic allows players to put more blood into their spells, doing so will increase spells potency. This can change projectile/increase damage/allow for continuous fire. Most spells are balanced by the fact that player when hit, will lose focus and “misfire”, misfire causes ranged projectiles to explode in players hands, restoring % of blood spent into charge based on difficulty. Melee strikes will happen when hit regardless of whether player wants to strike currently, unless specified otherwise.  
 
-**Template**
+### Template
 
 - **Name**: (Keep it simple you may change it later)
 - **Type**: (What’s spell main purpose, restoring health, dealing damage or supporting player/their damage) 
