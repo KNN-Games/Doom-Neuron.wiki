@@ -26,7 +26,7 @@
 - [Joseph/Józef](Józef)
 - [The Dealer](Dealer)
 
-### Przeciwnicy
+### [Przeciwnicy](Enemies)
 - [Stray/Zabłąkany](Stray)
 
 ## [Poziomy](Poziomy)
