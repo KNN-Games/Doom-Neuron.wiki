@@ -6,6 +6,8 @@ _Simply put: powerful weapons use blood as ammo, weak weapons have life steal_
 
 Charge mechanic allows players to put more blood into their spells, doing so will increase spells potency. This can change projectile/increase damage/allow for continuous fire. Most spells are balanced by the fact that player when hit, will lose focus and “misfire”, misfire causes ranged projectiles to explode in players hands, restoring % of blood spent into charge based on difficulty. Melee strikes will happen when hit regardless of whether player wants to strike currently, unless specified otherwise. 
 
+_Spells are somewhat similar to those in Noita in that regard that they are really dangerous to your enemies, but can also easily kill you if you're careless_
+
 ## Aesthetic and lore
 
 Bloody, dark, crimson. Conjured weapons are just as sharp as regular ones. Similar to blood incantations from Elden Ring. 
