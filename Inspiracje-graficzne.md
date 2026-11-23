@@ -1,3 +1,12 @@
+## Gotyckie zamki
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/9e4cff23-c4fd-41c1-b719-1c9fd8cf40df" />
+
+_Unknown_
+
+<img width="660" height="371" alt="image" src="https://github.com/user-attachments/assets/b5cf2361-8fd3-454e-8a2f-7078f3e4992b" />
+
+_DMC 1 Mansion_
+
 ## Ciemność
 <img width="1666" height="937" alt="inspiracja-darkness-1" src="https://github.com/user-attachments/assets/db354e8a-dffc-4473-9fa0-6fe56b11e36f" />
 
