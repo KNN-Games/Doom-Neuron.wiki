@@ -1,5 +1,5 @@
 ## Gotyckie zamki
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/9e4cff23-c4fd-41c1-b719-1c9fd8cf40df" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/9e4cff23-c4fd-41c1-b719-1c9fd8cf40df" />
 
 _Unknown_
 
