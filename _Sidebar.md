@@ -32,7 +32,5 @@
 ## [Poziomy](Poziomy)
 - [Tutorial](Tutorial)
 
-## Muzyka i dźwięk
-
 ## Dokumentacja techniczna
 - [Opcjonalne pomysły na przyszłość](Luźne-pomysły)
