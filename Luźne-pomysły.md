@@ -2,4 +2,4 @@
 - różne zakończenia zależne np. od tego jak szybko skończy się grę
 - opcjonalni, trudni bossowie
 - Enemies may have simple variants trying to make them fit into their environment. 
-- po powrocie do wcześniej lokacji wrogowie w nim są inni, mocniejsi (w sensie pojawia się inny, silniejszy encounter). Może to działać np. tak: jesteś w lokacji 3, dostajesz tam zadanie poboczne, które Ci mówi, że masz wrócić do lokacji 1 i coś tam zrobić. Jak tam wrócisz to wrogowie na całym poziomie są inni, trudniejsi
+- po powrocie do wcześniej lokacji wrogowie w nim są inni, mocniejsi (w sensie pojawia się inny, silniejszy encounter). Może to działać np. tak: jesteś w lokacji 3, dostajesz tam zadanie poboczne, które Ci mówi, że masz wrócić do lokacji 1 i coś tam zrobić. Jak tam wrócisz to wrogowie na całym poziomie są inni, trudniejsi. Alternatywnie pokonanie bossa wzmacnia encounters
