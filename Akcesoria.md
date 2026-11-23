@@ -8,7 +8,7 @@ Each slot may fit only 1 type of accessory associated with it, player has comple
 
 Similarly to spells, accessories shouldn’t directly power creep one another but provide more interesting synergies, accessories and especially powerful accessories can have drawbacks to equipping them, along raising player stats they may also lower them, or introduce new dangerous mechanics. To help with that each slot should do something else.  
 
-**Template**
+### Template
 
 - **Name**: (Keep it simple you may change it later) 
 - **Slot**: (Where does the accessory go?) 
