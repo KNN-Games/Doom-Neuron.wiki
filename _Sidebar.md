@@ -5,6 +5,7 @@
 ## Mechaniki
 - [System zapisów](System-zapisów)
 - [Sklep](sklep)
+- [Movement](movement)
 
 ### UI
 - [Menu główne](Menu-główne)
