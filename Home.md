@@ -5,7 +5,6 @@ W wiki dodajemy całą dokumentację z gry, zarówno fabularną jak i techniczn�
 **CO JEST DO DODANIA:**
 
 Postacie główne:
-•	Protagonistka
 •	Antagonista (The King?)
 •	Mąż protagonistki (side boss?)
 
