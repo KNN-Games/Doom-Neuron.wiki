@@ -4,6 +4,6 @@ Mary is initially blinded by rage and feelings of betrayal but also confusion, a
 
 Her design is of a burned person with a black scorched wedding dress she wore on her final day.
 
-Inspiration was corpse bride concept that is often seen in many zombie movies, and dabi from mha (mostly for face design but also for burn mark design!).
+Inspiration was corpse bride concept that is often seen in many zombie movies, and Dabi from My Hero Academia (mostly for face design but also for burn mark design!).
 
 Dress design made by Józefina Wisniewska.
