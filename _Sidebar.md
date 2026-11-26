@@ -22,7 +22,7 @@
 - [Inspiracje Graficzne](Inspiracje-graficzne)
 
 ### Postacie
-- [Mary/Maria, protagonistka](Maria)
+- [Mary/Maria, protagonistka](Mary)
 - [The King/Król, antagonista](Król)
 - [Joseph/Józef](Józef)
 - [The Dealer](Dealer)
