@@ -34,6 +34,3 @@ Ogólny gameplay dynamiczny, bez dialogów - ciągła akcja
 Znajdźki > jakiś marker czy wszystko jest znalezione/zrobione w lokacji
 Sekretne pokoje
 NIE ROBIMY prowadzącej linii, gdzie gracz ma iść
-I nie robimy poziomów trudności
-
-Użycie AI: Nigdzie, gdzie gracz to widzi, jedynie do pomocy w programowaniu, ale tak żeby utrzymać jakość (i nie było emotek w komentarzach /s)
