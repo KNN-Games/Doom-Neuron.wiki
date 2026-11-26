@@ -37,3 +37,4 @@
 ## Dokumentacja techniczna
 - [Opcjonalne pomysły na przyszłość](Luźne-pomysły)
 - [Modular Design](modular-design)
+- [Credits](credits)
