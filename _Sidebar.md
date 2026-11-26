@@ -2,7 +2,7 @@
 
 - [Strona główna](Home)
 
-## Mechaniki
+## [Gameplay](gameplay)
 - [System zapisów](System-zapisów)
 - [Sklep](sklep)
 - [Movement](movement)
