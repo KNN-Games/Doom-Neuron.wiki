@@ -8,9 +8,6 @@ Postacie główne:
 •	Antagonista (The King?)
 •	Mąż protagonistki (side boss?)
 
-Movement:
-•	Na początku tylko bieganie
-
 Bossy: 
 •	Fabuła ma ich ~3
 
