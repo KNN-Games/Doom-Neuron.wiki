@@ -8,8 +8,9 @@
 - [Movement](movement)
 
 ### UI
-- [Menu główne](Menu-główne)
+- [menu główne](Menu-główne)
 - [Menu opcji](Menu-opcji)
+- [Menu Pauzy](Menu-pauzy)
 - [HUD](HUD)
 - [Ekran mapy](Mapa)
 
