@@ -1,5 +1,5 @@
 ## Low poly
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/8445d417-a89a-4343-9d58-86a7b8e69a87" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/8445d417-a89a-4343-9d58-86a7b8e69a87" />
 
 _ULTRAKILL Limbo_
 
