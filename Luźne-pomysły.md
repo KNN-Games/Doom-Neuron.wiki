@@ -3,3 +3,4 @@
 - opcjonalni, trudni bossowie
 - Enemies may have simple variants trying to make them fit into their environment. 
 - po powrocie do wcześniej lokacji wrogowie w nim są inni, mocniejsi (w sensie pojawia się inny, silniejszy encounter). Może to działać np. tak: jesteś w lokacji 3, dostajesz tam zadanie poboczne, które Ci mówi, że masz wrócić do lokacji 1 i coś tam zrobić. Jak tam wrócisz to wrogowie na całym poziomie są inni, trudniejsi. Alternatywnie pokonanie bossa wzmacnia encounters
+- możemy dodać coś podobnego do statuetek Mariki z Elden Ring, które służą do redukowania walk of shame - są to checkpointy poza bezpiecznymi strefami ustawione blisko dużych walk, żeby powtarzanie ciężkiej walki nie składało się w większości z chodzenia.
