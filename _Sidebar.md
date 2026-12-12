@@ -16,7 +16,7 @@
 
 ### [Bronie](Bronie)
 - [Sword/Miecz](Miecz)
-- [Kula](Kula)
+- [Orb/Kula](Kula)
 
 ### [Akcesoria](Akcesoria)
 
