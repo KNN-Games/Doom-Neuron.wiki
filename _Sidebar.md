@@ -15,7 +15,7 @@
 - [Ekran mapy](Mapa)
 
 ### [Bronie](Bronie)
-- [Miecz](Sword/Miecz)
+- [Sword/Miecz](Miecz)
 - [Kula](Kula)
 
 ### [Akcesoria](Akcesoria)
