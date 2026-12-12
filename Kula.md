@@ -33,6 +33,6 @@ Can spam click, to quickly shoot small projectiles or hold down mouse button, to
 
 ---
 
-Trzeba będzie sprawdzić czy mechanika wybuchu przy ładowaniu to dobry pomysł.
+Must test if exploding when charging is interrupted is a good idea.
 
-Może połączmy atak dodatkowy i wybuch z ataku wroga podczas ładowania?
+Maybe we can combine the additional attack with the explosion from interrupted charging?
