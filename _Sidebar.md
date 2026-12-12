@@ -14,7 +14,7 @@
 - [HUD](HUD)
 - [Ekran mapy](Mapa)
 
-### [Bronie](Bronie)
+### [Spells/Bronie](Bronie)
 - [Sword/Miecz](Miecz)
 - [Orb/Kula](Kula)
 
