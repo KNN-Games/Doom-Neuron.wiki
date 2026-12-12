@@ -2,35 +2,34 @@
 
 *Shoot small orbs quickly or charge it up to make them more powerful. Charge long enough and the orb will turn into a lighting fast shard. Be careful, if an enemy hits you while charging you will explode.* 
 
-Drugie zaklęcie, zdobywane szybko po zdobyciu miecza.
-Można szybko klikać, żeby strzelać szybko małymi pociskami lub przytrzymywać strzał, by ładować pocisk.
+Second spell, acquired not long after sword.
+Can spam click, to quickly shoot small projectiles or hold down mouse button, to overcharge them
+**Basic Attack:**
 
-**Atak standardowy:**
+- small, fast-moving orb with no gravity
+- deals medium damage
+- consumes little blood
 
-- małej wielkości szybko lecący pocisk w kształcie kuli nie mający grawitacji
-- zadaje średnie obrażenia
-- zużywa dość mało krwi
+**Charged attack, phase 1:**
 
-**Atak naładowany, 1 faza:**
+- like basic attack, but with tweaked values
+- causes small AoE explosion
+- deals more damage
+- the projectile is a bit larger
 
-- Działa jak atak standardowy, tylko ze zmienionymi wartościami
-- powoduje małą eksplozję AoE
-- zadaje więcej obrażeń
-- pocisk jest trochę większy
+**Charged attack, phase 2:**
 
-**Atak naładowany, 2 faza:**
+- hitscan that pierces targets
+- very big damage
+- consumes a medium amount of blood
+- long charging time
+- stuns enemies.
+- if you take enough damage during charging, the projectile explodes in your hand dealing damage equal to the uncharged version of the spell. If this kills an enemy, you don't take damage from the explosion (or causes the same effect as the additional attack)
 
-- hitscan przebijający wrogów
-- bardzo duże obrażenia
-- średni koszt w krwi
-- ładowanie dość długie
-- powoduje ogłuszenie.
-- jeśli podczas ładowania zaklęcia dostaniesz nie małe obrażenia to pocisk wybucha Ci w ręce siłą ataku nienaładowanego. Jeśli zabije to jakiegoś wroga to nie zada Ci to obrażeń. (albo wywołuje ten sam efekt co atak specjalny)
+**Additional Attack:**
 
-**Atak dodatkowy:**
-
-- wywołaj większy wybuch wokół siebie, który zadaje obrażenia tobie i wrogom. Ataki z tego wybuchu mają duży lifesteal
-- można wykonać tylko co parę sekund.
+- cause a larger explosion aroud yourself, dealing damage to both you and enemies. This explosion has big lifesteal
+- can only be used every few seconds
 
 ---
 
