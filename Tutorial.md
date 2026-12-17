@@ -7,11 +7,11 @@
 
 **Układ pokojów**
 
-<img width="810" height="282" alt="image" src="https://github.com/user-attachments/assets/23cea162-85c4-40d7-b4ff-08bb1978a752" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/23cea162-85c4-40d7-b4ff-08bb1978a752" />
 (niebieska kula to gracz obrócony w stronę strzałki)
 
 **Inspiracje graficzne:**
 
-<img width="1024" height="683" alt="image" src="https://github.com/user-attachments/assets/774777cc-11be-40da-81f7-ce075a5776fb" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/774777cc-11be-40da-81f7-ce075a5776fb" />
 
-<img width="2129" height="1409" alt="image" src="https://github.com/user-attachments/assets/2b4942b7-17a5-425f-b160-59d600509df5" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/2b4942b7-17a5-425f-b160-59d600509df5" />
