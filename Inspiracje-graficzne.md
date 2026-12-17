@@ -6,7 +6,7 @@ _ULTRAKILL Limbo_
 ## Gotyckie zamki
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/9e4cff23-c4fd-41c1-b719-1c9fd8cf40df" />
 
-_Unknown_
+_Dark Souls 3 Anor Londo_
 
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/b5cf2361-8fd3-454e-8a2f-7078f3e4992b" />
 
@@ -28,7 +28,7 @@ _ULTRAKILL garden of forking paths_
 ## Body horror
 <img width="900" height="500" alt="inspiracja-body-horror-1" src="https://github.com/user-attachments/assets/767287ef-55dc-4539-94f7-27353211dd52" />
 
-_unknown_
+_Angel at Dusk_
 
 <img width="900" height="500" alt="inspiracja-body-horror-2" src="https://github.com/user-attachments/assets/7d9ee1a0-f898-434b-89d6-75e68109f76c" />
 
